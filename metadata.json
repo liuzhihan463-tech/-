@@ -1,0 +1,6 @@
+{
+  "name": "Song Porcelain Digital Exhibition",
+  "description": "An ultra-smooth interactive digital exhibition of Song Dynasty celadon porcelain, with 3D virtual gallery roaming and real-time camera motion, gesture, and body interaction.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
